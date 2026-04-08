@@ -1,0 +1,1201 @@
+customer_id,recency,frequency,monetary,cluster,segment
+CUST-00001,44,4,363.2,1,Recent Low Spend
+CUST-00002,19,4,419.81,1,Recent Low Spend
+CUST-00003,16,7,687.52,1,Recent Low Spend
+CUST-00004,21,8,610.73,3,Growth Potential
+CUST-00005,28,5,447.24,1,Recent Low Spend
+CUST-00006,37,5,546.46,1,Recent Low Spend
+CUST-00007,20,4,388.43,1,Recent Low Spend
+CUST-00008,199,4,321.07,2,Churn Risk
+CUST-00009,161,5,266.52,2,Churn Risk
+CUST-00010,2,18,3176.31,0,High Value Loyal
+CUST-00011,3,13,2398.12,0,High Value Loyal
+CUST-00012,152,4,272.92,2,Churn Risk
+CUST-00013,23,4,451.26,1,Recent Low Spend
+CUST-00014,32,11,1020.32,3,Growth Potential
+CUST-00015,189,2,158.31,2,Churn Risk
+CUST-00016,22,8,702.67,3,Growth Potential
+CUST-00017,175,2,150.17,2,Churn Risk
+CUST-00018,20,2,65.25,1,Recent Low Spend
+CUST-00019,120,7,421.33,2,Churn Risk
+CUST-00020,4,17,3017.49,0,High Value Loyal
+CUST-00021,2,13,2299.56,0,High Value Loyal
+CUST-00022,27,4,440.75,1,Recent Low Spend
+CUST-00023,2,15,2879.72,0,High Value Loyal
+CUST-00024,53,1,54.23,1,Recent Low Spend
+CUST-00025,3,19,3327.91,0,High Value Loyal
+CUST-00026,150,5,292.62,2,Churn Risk
+CUST-00027,126,3,179.72,2,Churn Risk
+CUST-00028,54,5,424.25,1,Recent Low Spend
+CUST-00029,91,3,226.16,2,Churn Risk
+CUST-00030,200,6,379.56,2,Churn Risk
+CUST-00031,27,9,870.69,3,Growth Potential
+CUST-00032,16,6,477.07,1,Recent Low Spend
+CUST-00033,31,1,48.38,1,Recent Low Spend
+CUST-00034,12,15,2723.77,0,High Value Loyal
+CUST-00035,23,9,839.58,3,Growth Potential
+CUST-00036,203,5,322.84,2,Churn Risk
+CUST-00037,19,6,548.71,1,Recent Low Spend
+CUST-00038,18,11,1205.67,3,Growth Potential
+CUST-00039,30,7,672.53,1,Recent Low Spend
+CUST-00040,6,8,1440.82,3,Growth Potential
+CUST-00041,126,4,302.43,2,Churn Risk
+CUST-00042,11,13,2220.59,0,High Value Loyal
+CUST-00043,17,11,987.27,3,Growth Potential
+CUST-00044,58,9,832.71,3,Growth Potential
+CUST-00045,8,11,1995.11,3,Growth Potential
+CUST-00046,22,11,1060.64,3,Growth Potential
+CUST-00047,23,12,1161.73,3,Growth Potential
+CUST-00048,25,8,690.49,3,Growth Potential
+CUST-00049,9,10,1647.5,3,Growth Potential
+CUST-00050,101,6,330.25,2,Churn Risk
+CUST-00051,8,13,2342.01,0,High Value Loyal
+CUST-00052,117,7,486.17,2,Churn Risk
+CUST-00053,27,4,423.35,1,Recent Low Spend
+CUST-00054,230,5,334.1,2,Churn Risk
+CUST-00055,232,2,99.93,2,Churn Risk
+CUST-00056,52,4,385.34,1,Recent Low Spend
+CUST-00057,40,9,750.15,3,Growth Potential
+CUST-00058,109,7,399.15,2,Churn Risk
+CUST-00059,26,8,726.35,3,Growth Potential
+CUST-00060,27,8,741.09,3,Growth Potential
+CUST-00061,7,16,2759.34,0,High Value Loyal
+CUST-00062,18,11,1033.93,3,Growth Potential
+CUST-00063,40,9,662.62,3,Growth Potential
+CUST-00064,32,10,1052.56,3,Growth Potential
+CUST-00065,98,7,505.22,2,Churn Risk
+CUST-00066,19,7,575.25,1,Recent Low Spend
+CUST-00067,8,1,45.93,1,Recent Low Spend
+CUST-00068,33,12,1188.8,3,Growth Potential
+CUST-00069,122,6,357.76,2,Churn Risk
+CUST-00070,6,13,2522.33,0,High Value Loyal
+CUST-00071,123,6,391.27,2,Churn Risk
+CUST-00072,106,4,236.1,2,Churn Risk
+CUST-00073,24,5,501.4,1,Recent Low Spend
+CUST-00074,20,3,120.3,1,Recent Low Spend
+CUST-00075,201,6,318.98,2,Churn Risk
+CUST-00076,6,3,150.51,1,Recent Low Spend
+CUST-00077,23,9,835.51,3,Growth Potential
+CUST-00078,29,11,923.19,3,Growth Potential
+CUST-00079,16,8,785.22,3,Growth Potential
+CUST-00080,22,9,845.11,3,Growth Potential
+CUST-00081,114,6,467.61,2,Churn Risk
+CUST-00082,16,5,512.07,1,Recent Low Spend
+CUST-00083,112,4,307.07,2,Churn Risk
+CUST-00084,18,10,910.28,3,Growth Potential
+CUST-00085,8,16,2797.19,0,High Value Loyal
+CUST-00086,23,8,705.84,3,Growth Potential
+CUST-00087,21,12,1233.0,3,Growth Potential
+CUST-00088,5,13,2332.01,0,High Value Loyal
+CUST-00089,249,2,109.98,2,Churn Risk
+CUST-00090,3,19,3498.98,0,High Value Loyal
+CUST-00091,236,3,245.41,2,Churn Risk
+CUST-00092,25,1,40.49,1,Recent Low Spend
+CUST-00093,235,6,419.7,2,Churn Risk
+CUST-00094,26,9,942.46,3,Growth Potential
+CUST-00095,19,7,680.29,1,Recent Low Spend
+CUST-00096,93,3,198.51,2,Churn Risk
+CUST-00097,9,3,134.4,1,Recent Low Spend
+CUST-00098,3,11,2097.58,3,Growth Potential
+CUST-00099,18,12,1027.7,3,Growth Potential
+CUST-00100,20,11,1054.1,3,Growth Potential
+CUST-00101,31,4,356.69,1,Recent Low Spend
+CUST-00102,13,2,75.18,1,Recent Low Spend
+CUST-00103,131,4,186.1,2,Churn Risk
+CUST-00104,4,18,3193.09,0,High Value Loyal
+CUST-00105,33,5,501.58,1,Recent Low Spend
+CUST-00106,18,1,58.34,1,Recent Low Spend
+CUST-00107,153,7,506.79,2,Churn Risk
+CUST-00108,36,5,325.06,1,Recent Low Spend
+CUST-00109,33,5,427.83,1,Recent Low Spend
+CUST-00110,249,2,160.74,2,Churn Risk
+CUST-00111,25,10,937.59,3,Growth Potential
+CUST-00112,36,8,676.88,3,Growth Potential
+CUST-00113,3,17,3014.19,0,High Value Loyal
+CUST-00114,29,9,911.87,3,Growth Potential
+CUST-00115,3,13,2362.11,0,High Value Loyal
+CUST-00116,114,7,387.92,2,Churn Risk
+CUST-00117,11,9,1713.21,3,Growth Potential
+CUST-00118,3,17,2837.93,0,High Value Loyal
+CUST-00119,3,18,3167.12,0,High Value Loyal
+CUST-00120,15,11,1964.84,3,Growth Potential
+CUST-00121,112,4,258.41,2,Churn Risk
+CUST-00122,146,4,257.65,2,Churn Risk
+CUST-00123,2,14,2508.18,0,High Value Loyal
+CUST-00124,2,14,2556.77,0,High Value Loyal
+CUST-00125,2,17,3052.44,0,High Value Loyal
+CUST-00126,33,7,687.64,1,Recent Low Spend
+CUST-00127,130,7,475.94,2,Churn Risk
+CUST-00128,23,11,1042.08,3,Growth Potential
+CUST-00129,4,8,1443.6,3,Growth Potential
+CUST-00130,151,7,536.66,2,Churn Risk
+CUST-00131,35,7,613.65,1,Recent Low Spend
+CUST-00132,20,5,385.28,1,Recent Low Spend
+CUST-00133,162,2,153.92,2,Churn Risk
+CUST-00134,22,3,115.83,1,Recent Low Spend
+CUST-00135,44,6,614.22,1,Recent Low Spend
+CUST-00136,56,9,828.71,3,Growth Potential
+CUST-00137,10,3,135.57,1,Recent Low Spend
+CUST-00138,22,11,1117.22,3,Growth Potential
+CUST-00139,195,7,443.28,2,Churn Risk
+CUST-00140,3,19,3378.57,0,High Value Loyal
+CUST-00141,2,9,1562.56,3,Growth Potential
+CUST-00142,2,16,2784.99,0,High Value Loyal
+CUST-00143,2,14,2595.04,0,High Value Loyal
+CUST-00144,3,13,2333.35,0,High Value Loyal
+CUST-00145,19,9,781.08,3,Growth Potential
+CUST-00146,2,10,1806.38,3,Growth Potential
+CUST-00147,17,9,895.45,3,Growth Potential
+CUST-00148,25,11,1039.18,3,Growth Potential
+CUST-00149,160,6,358.76,2,Churn Risk
+CUST-00150,234,4,261.56,2,Churn Risk
+CUST-00151,104,6,344.52,2,Churn Risk
+CUST-00152,128,7,381.98,2,Churn Risk
+CUST-00153,29,5,551.09,1,Recent Low Spend
+CUST-00154,96,5,298.93,2,Churn Risk
+CUST-00155,19,12,1193.23,3,Growth Potential
+CUST-00156,36,6,568.48,1,Recent Low Spend
+CUST-00157,105,5,355.11,2,Churn Risk
+CUST-00158,143,6,338.4,2,Churn Risk
+CUST-00159,38,5,488.64,1,Recent Low Spend
+CUST-00160,9,12,2146.73,3,Growth Potential
+CUST-00161,10,2,85.93,1,Recent Low Spend
+CUST-00162,19,11,941.26,3,Growth Potential
+CUST-00163,21,8,778.01,3,Growth Potential
+CUST-00164,7,12,2311.28,0,High Value Loyal
+CUST-00165,121,7,427.69,2,Churn Risk
+CUST-00166,25,11,911.56,3,Growth Potential
+CUST-00167,199,5,340.36,2,Churn Risk
+CUST-00168,114,2,75.09,2,Churn Risk
+CUST-00169,2,10,1811.12,3,Growth Potential
+CUST-00170,91,5,314.29,2,Churn Risk
+CUST-00171,6,13,2490.58,0,High Value Loyal
+CUST-00172,27,11,883.4,3,Growth Potential
+CUST-00173,187,4,297.63,2,Churn Risk
+CUST-00174,9,2,108.04,1,Recent Low Spend
+CUST-00175,10,8,1427.8,3,Growth Potential
+CUST-00176,7,20,3732.41,0,High Value Loyal
+CUST-00177,2,10,1970.55,3,Growth Potential
+CUST-00178,23,5,470.05,1,Recent Low Spend
+CUST-00179,92,3,210.28,2,Churn Risk
+CUST-00180,4,13,2380.76,0,High Value Loyal
+CUST-00181,41,9,867.15,3,Growth Potential
+CUST-00182,16,1,28.52,1,Recent Low Spend
+CUST-00183,91,2,123.75,2,Churn Risk
+CUST-00184,144,4,231.48,2,Churn Risk
+CUST-00185,45,4,382.23,1,Recent Low Spend
+CUST-00186,23,10,1002.97,3,Growth Potential
+CUST-00187,9,9,1568.77,3,Growth Potential
+CUST-00188,22,9,984.05,3,Growth Potential
+CUST-00189,10,8,1517.11,3,Growth Potential
+CUST-00190,3,20,3510.56,0,High Value Loyal
+CUST-00191,229,4,269.3,2,Churn Risk
+CUST-00192,332,2,155.18,2,Churn Risk
+CUST-00193,28,6,684.22,1,Recent Low Spend
+CUST-00194,179,4,283.79,2,Churn Risk
+CUST-00195,163,6,372.36,2,Churn Risk
+CUST-00196,23,6,654.85,1,Recent Low Spend
+CUST-00197,44,2,66.03,1,Recent Low Spend
+CUST-00198,36,6,625.26,1,Recent Low Spend
+CUST-00199,32,6,537.57,1,Recent Low Spend
+CUST-00200,44,6,521.62,1,Recent Low Spend
+CUST-00201,2,9,1782.15,3,Growth Potential
+CUST-00202,28,10,1032.55,3,Growth Potential
+CUST-00203,3,9,1652.32,3,Growth Potential
+CUST-00204,66,4,414.39,1,Recent Low Spend
+CUST-00205,104,6,316.67,2,Churn Risk
+CUST-00206,137,4,225.02,2,Churn Risk
+CUST-00207,23,7,691.1,1,Recent Low Spend
+CUST-00208,4,14,2782.86,0,High Value Loyal
+CUST-00209,11,3,163.88,1,Recent Low Spend
+CUST-00210,17,10,873.97,3,Growth Potential
+CUST-00211,20,12,1041.33,3,Growth Potential
+CUST-00212,141,4,314.39,2,Churn Risk
+CUST-00213,27,10,951.35,3,Growth Potential
+CUST-00214,4,11,1940.79,3,Growth Potential
+CUST-00215,3,12,2122.54,3,Growth Potential
+CUST-00216,231,4,265.17,2,Churn Risk
+CUST-00217,16,5,503.53,1,Recent Low Spend
+CUST-00218,35,8,645.83,3,Growth Potential
+CUST-00219,223,4,239.23,2,Churn Risk
+CUST-00220,61,7,612.55,1,Recent Low Spend
+CUST-00221,7,12,2195.5,0,High Value Loyal
+CUST-00222,22,10,1086.56,3,Growth Potential
+CUST-00223,27,6,503.24,1,Recent Low Spend
+CUST-00224,2,13,2317.91,0,High Value Loyal
+CUST-00225,18,7,814.57,3,Growth Potential
+CUST-00226,115,5,274.09,2,Churn Risk
+CUST-00227,17,6,539.86,1,Recent Low Spend
+CUST-00228,145,6,287.92,2,Churn Risk
+CUST-00229,2,16,2854.42,0,High Value Loyal
+CUST-00230,95,2,128.12,2,Churn Risk
+CUST-00231,27,11,999.47,3,Growth Potential
+CUST-00232,8,1,31.14,1,Recent Low Spend
+CUST-00233,105,7,486.45,2,Churn Risk
+CUST-00234,139,7,383.18,2,Churn Risk
+CUST-00235,5,18,3096.55,0,High Value Loyal
+CUST-00236,22,11,963.92,3,Growth Potential
+CUST-00237,21,9,797.63,3,Growth Potential
+CUST-00238,73,5,442.1,1,Recent Low Spend
+CUST-00239,8,14,2533.11,0,High Value Loyal
+CUST-00240,193,4,245.43,2,Churn Risk
+CUST-00241,34,1,28.52,1,Recent Low Spend
+CUST-00242,237,4,262.42,2,Churn Risk
+CUST-00243,23,4,361.83,1,Recent Low Spend
+CUST-00244,107,7,469.85,2,Churn Risk
+CUST-00245,97,5,295.43,2,Churn Risk
+CUST-00246,40,9,890.7,3,Growth Potential
+CUST-00247,16,6,656.35,1,Recent Low Spend
+CUST-00248,25,8,741.18,3,Growth Potential
+CUST-00249,43,7,542.75,1,Recent Low Spend
+CUST-00250,21,7,727.2,1,Recent Low Spend
+CUST-00251,21,11,1063.74,3,Growth Potential
+CUST-00252,103,2,91.28,2,Churn Risk
+CUST-00253,6,8,1362.8,3,Growth Potential
+CUST-00254,114,6,384.07,2,Churn Risk
+CUST-00255,160,5,325.99,2,Churn Risk
+CUST-00256,16,9,904.8,3,Growth Potential
+CUST-00257,5,17,3062.58,0,High Value Loyal
+CUST-00258,2,1,36.85,1,Recent Low Spend
+CUST-00259,159,7,446.09,2,Churn Risk
+CUST-00260,25,6,484.6,1,Recent Low Spend
+CUST-00261,109,3,146.33,2,Churn Risk
+CUST-00262,27,8,819.64,3,Growth Potential
+CUST-00263,21,6,566.33,1,Recent Low Spend
+CUST-00264,111,5,355.01,2,Churn Risk
+CUST-00265,130,6,457.46,2,Churn Risk
+CUST-00266,94,6,447.98,2,Churn Risk
+CUST-00267,9,11,2193.52,3,Growth Potential
+CUST-00268,100,4,370.62,2,Churn Risk
+CUST-00269,164,3,189.35,2,Churn Risk
+CUST-00270,3,18,3055.17,0,High Value Loyal
+CUST-00271,141,7,431.0,2,Churn Risk
+CUST-00272,2,19,3496.52,0,High Value Loyal
+CUST-00273,8,11,1899.03,3,Growth Potential
+CUST-00274,120,5,287.41,2,Churn Risk
+CUST-00275,81,4,304.43,1,Recent Low Spend
+CUST-00276,135,3,178.18,2,Churn Risk
+CUST-00277,137,2,113.74,2,Churn Risk
+CUST-00278,16,9,863.58,3,Growth Potential
+CUST-00279,215,6,398.38,2,Churn Risk
+CUST-00280,2,18,3418.09,0,High Value Loyal
+CUST-00281,2,9,1682.4,3,Growth Potential
+CUST-00282,70,4,372.53,1,Recent Low Spend
+CUST-00283,95,5,348.09,2,Churn Risk
+CUST-00284,39,8,823.27,3,Growth Potential
+CUST-00285,2,17,2978.31,0,High Value Loyal
+CUST-00286,3,2,92.3,1,Recent Low Spend
+CUST-00287,180,6,311.13,2,Churn Risk
+CUST-00288,37,6,538.9,1,Recent Low Spend
+CUST-00289,227,7,436.28,2,Churn Risk
+CUST-00290,176,2,128.25,2,Churn Risk
+CUST-00291,5,2,103.89,1,Recent Low Spend
+CUST-00292,144,2,118.14,2,Churn Risk
+CUST-00293,16,2,99.97,1,Recent Low Spend
+CUST-00294,19,6,485.79,1,Recent Low Spend
+CUST-00295,38,12,1103.58,3,Growth Potential
+CUST-00296,17,12,1188.0,3,Growth Potential
+CUST-00297,40,8,731.75,3,Growth Potential
+CUST-00298,3,8,1403.42,3,Growth Potential
+CUST-00299,26,4,473.09,1,Recent Low Spend
+CUST-00300,2,12,2034.45,3,Growth Potential
+CUST-00301,30,4,376.14,1,Recent Low Spend
+CUST-00302,2,20,3660.36,0,High Value Loyal
+CUST-00303,6,10,1969.04,3,Growth Potential
+CUST-00304,123,3,174.8,2,Churn Risk
+CUST-00305,4,12,1917.56,3,Growth Potential
+CUST-00306,5,11,2025.58,3,Growth Potential
+CUST-00307,8,16,2570.62,0,High Value Loyal
+CUST-00308,43,7,605.51,1,Recent Low Spend
+CUST-00309,2,2,90.11,1,Recent Low Spend
+CUST-00310,20,8,804.24,3,Growth Potential
+CUST-00311,25,7,638.5,1,Recent Low Spend
+CUST-00312,2,20,3772.65,0,High Value Loyal
+CUST-00313,33,6,431.7,1,Recent Low Spend
+CUST-00314,27,10,892.76,3,Growth Potential
+CUST-00315,14,1,42.24,1,Recent Low Spend
+CUST-00316,118,2,120.52,2,Churn Risk
+CUST-00317,2,12,2211.11,0,High Value Loyal
+CUST-00318,17,8,673.28,3,Growth Potential
+CUST-00319,27,5,519.06,1,Recent Low Spend
+CUST-00320,3,11,1931.46,3,Growth Potential
+CUST-00321,7,14,2417.42,0,High Value Loyal
+CUST-00322,43,1,38.15,1,Recent Low Spend
+CUST-00323,22,1,58.48,1,Recent Low Spend
+CUST-00324,106,3,168.19,2,Churn Risk
+CUST-00325,35,10,958.97,3,Growth Potential
+CUST-00326,159,5,372.09,2,Churn Risk
+CUST-00327,6,12,2007.92,3,Growth Potential
+CUST-00328,146,2,87.8,2,Churn Risk
+CUST-00329,4,11,2001.8,3,Growth Potential
+CUST-00330,30,5,368.73,1,Recent Low Spend
+CUST-00331,27,7,645.65,1,Recent Low Spend
+CUST-00332,21,10,1014.5,3,Growth Potential
+CUST-00333,13,2,99.0,1,Recent Low Spend
+CUST-00334,16,8,692.8,3,Growth Potential
+CUST-00335,20,12,1079.05,3,Growth Potential
+CUST-00336,4,15,2887.25,0,High Value Loyal
+CUST-00337,157,4,195.53,2,Churn Risk
+CUST-00338,16,8,740.64,3,Growth Potential
+CUST-00339,24,8,665.94,3,Growth Potential
+CUST-00340,109,7,448.33,2,Churn Risk
+CUST-00341,100,4,248.64,2,Churn Risk
+CUST-00342,3,10,1803.8,3,Growth Potential
+CUST-00343,180,4,273.55,2,Churn Risk
+CUST-00344,35,4,419.94,1,Recent Low Spend
+CUST-00345,141,3,171.32,2,Churn Risk
+CUST-00346,3,12,2238.05,0,High Value Loyal
+CUST-00347,29,12,1081.99,3,Growth Potential
+CUST-00348,41,11,1167.44,3,Growth Potential
+CUST-00349,164,5,288.25,2,Churn Risk
+CUST-00350,8,15,2677.35,0,High Value Loyal
+CUST-00351,25,9,812.86,3,Growth Potential
+CUST-00352,122,5,315.11,2,Churn Risk
+CUST-00353,11,10,1878.6,3,Growth Potential
+CUST-00354,16,12,1130.16,3,Growth Potential
+CUST-00355,17,9,805.25,3,Growth Potential
+CUST-00356,39,10,1022.86,3,Growth Potential
+CUST-00357,7,15,2628.75,0,High Value Loyal
+CUST-00358,20,9,894.49,3,Growth Potential
+CUST-00359,2,16,2939.02,0,High Value Loyal
+CUST-00360,118,3,167.5,2,Churn Risk
+CUST-00361,16,10,1687.01,3,Growth Potential
+CUST-00362,24,3,109.09,1,Recent Low Spend
+CUST-00363,190,4,259.42,2,Churn Risk
+CUST-00364,2,8,1389.46,3,Growth Potential
+CUST-00365,27,5,382.02,1,Recent Low Spend
+CUST-00366,6,9,1598.82,3,Growth Potential
+CUST-00367,38,4,370.25,1,Recent Low Spend
+CUST-00368,4,15,2670.55,0,High Value Loyal
+CUST-00369,16,10,863.62,3,Growth Potential
+CUST-00370,26,9,915.61,3,Growth Potential
+CUST-00371,3,11,2015.29,3,Growth Potential
+CUST-00372,18,12,1282.9,3,Growth Potential
+CUST-00373,203,2,147.62,2,Churn Risk
+CUST-00374,31,10,1015.9,3,Growth Potential
+CUST-00375,2,20,3710.47,0,High Value Loyal
+CUST-00376,22,11,1075.93,3,Growth Potential
+CUST-00377,3,8,1423.81,3,Growth Potential
+CUST-00378,41,5,503.59,1,Recent Low Spend
+CUST-00379,33,7,704.53,1,Recent Low Spend
+CUST-00380,178,5,240.72,2,Churn Risk
+CUST-00381,2,16,2715.1,0,High Value Loyal
+CUST-00382,17,12,1319.78,3,Growth Potential
+CUST-00383,25,4,373.57,1,Recent Low Spend
+CUST-00384,15,3,145.71,1,Recent Low Spend
+CUST-00385,4,18,3193.91,0,High Value Loyal
+CUST-00386,124,7,564.12,2,Churn Risk
+CUST-00387,3,10,1867.34,3,Growth Potential
+CUST-00388,57,9,913.09,3,Growth Potential
+CUST-00389,11,13,2369.88,0,High Value Loyal
+CUST-00390,2,12,1900.98,3,Growth Potential
+CUST-00391,30,4,386.45,1,Recent Low Spend
+CUST-00392,14,8,1538.1,3,Growth Potential
+CUST-00393,34,4,348.2,1,Recent Low Spend
+CUST-00394,27,8,731.89,3,Growth Potential
+CUST-00395,2,11,1968.03,3,Growth Potential
+CUST-00396,16,12,1138.66,3,Growth Potential
+CUST-00397,31,10,925.23,3,Growth Potential
+CUST-00398,5,2,97.96,1,Recent Low Spend
+CUST-00399,8,11,1957.21,3,Growth Potential
+CUST-00400,15,1,49.79,1,Recent Low Spend
+CUST-00401,3,16,2806.64,0,High Value Loyal
+CUST-00402,18,5,578.57,1,Recent Low Spend
+CUST-00403,17,11,1072.62,3,Growth Potential
+CUST-00404,125,3,198.56,2,Churn Risk
+CUST-00405,16,7,657.49,1,Recent Low Spend
+CUST-00406,200,5,411.72,2,Churn Risk
+CUST-00407,4,20,3808.87,0,High Value Loyal
+CUST-00408,31,10,892.49,3,Growth Potential
+CUST-00409,45,5,422.19,1,Recent Low Spend
+CUST-00410,6,17,3105.09,0,High Value Loyal
+CUST-00411,159,3,208.04,2,Churn Risk
+CUST-00412,23,12,972.26,3,Growth Potential
+CUST-00413,23,10,1081.62,3,Growth Potential
+CUST-00414,18,12,1069.2,3,Growth Potential
+CUST-00415,200,2,137.73,2,Churn Risk
+CUST-00416,16,2,72.22,1,Recent Low Spend
+CUST-00417,125,6,379.49,2,Churn Risk
+CUST-00418,193,4,229.49,2,Churn Risk
+CUST-00419,5,19,3456.98,0,High Value Loyal
+CUST-00420,109,5,367.33,2,Churn Risk
+CUST-00421,101,7,518.31,2,Churn Risk
+CUST-00422,148,3,230.51,2,Churn Risk
+CUST-00423,33,2,77.9,1,Recent Low Spend
+CUST-00424,211,4,289.33,2,Churn Risk
+CUST-00425,63,4,379.68,1,Recent Low Spend
+CUST-00426,25,1,53.38,1,Recent Low Spend
+CUST-00427,18,9,857.61,3,Growth Potential
+CUST-00428,95,5,381.87,2,Churn Risk
+CUST-00429,108,5,304.18,2,Churn Risk
+CUST-00430,173,2,84.67,2,Churn Risk
+CUST-00431,19,12,1210.0,3,Growth Potential
+CUST-00432,159,4,249.94,2,Churn Risk
+CUST-00433,3,13,2431.97,0,High Value Loyal
+CUST-00434,31,11,1053.84,3,Growth Potential
+CUST-00435,17,11,1213.76,3,Growth Potential
+CUST-00436,16,9,862.29,3,Growth Potential
+CUST-00437,7,2,98.12,1,Recent Low Spend
+CUST-00438,4,9,1658.95,3,Growth Potential
+CUST-00439,4,18,3295.64,0,High Value Loyal
+CUST-00440,19,10,990.16,3,Growth Potential
+CUST-00441,16,8,731.25,3,Growth Potential
+CUST-00442,25,4,465.1,1,Recent Low Spend
+CUST-00443,101,2,177.79,2,Churn Risk
+CUST-00444,31,6,475.19,1,Recent Low Spend
+CUST-00445,27,11,804.37,3,Growth Potential
+CUST-00446,5,15,2751.06,0,High Value Loyal
+CUST-00447,4,14,2567.02,0,High Value Loyal
+CUST-00448,27,9,856.04,3,Growth Potential
+CUST-00449,135,6,410.54,2,Churn Risk
+CUST-00450,2,15,2510.83,0,High Value Loyal
+CUST-00451,3,18,2914.49,0,High Value Loyal
+CUST-00452,157,2,145.74,2,Churn Risk
+CUST-00453,18,10,899.45,3,Growth Potential
+CUST-00454,4,2,76.74,1,Recent Low Spend
+CUST-00455,116,7,406.07,2,Churn Risk
+CUST-00456,36,9,927.57,3,Growth Potential
+CUST-00457,7,20,3625.03,0,High Value Loyal
+CUST-00458,44,3,108.97,1,Recent Low Spend
+CUST-00459,17,8,736.79,3,Growth Potential
+CUST-00460,20,10,937.12,3,Growth Potential
+CUST-00461,147,6,397.78,2,Churn Risk
+CUST-00462,21,2,103.07,1,Recent Low Spend
+CUST-00463,38,3,124.76,1,Recent Low Spend
+CUST-00464,52,7,703.28,1,Recent Low Spend
+CUST-00465,23,6,605.64,1,Recent Low Spend
+CUST-00466,49,10,1037.18,3,Growth Potential
+CUST-00467,147,6,448.17,2,Churn Risk
+CUST-00468,22,6,573.54,1,Recent Low Spend
+CUST-00469,249,5,263.72,2,Churn Risk
+CUST-00470,27,11,1105.11,3,Growth Potential
+CUST-00471,118,4,281.44,2,Churn Risk
+CUST-00472,3,18,3259.13,0,High Value Loyal
+CUST-00473,22,9,880.86,3,Growth Potential
+CUST-00474,19,5,468.35,1,Recent Low Spend
+CUST-00475,246,3,254.08,2,Churn Risk
+CUST-00476,37,6,568.49,1,Recent Low Spend
+CUST-00477,16,6,528.8,1,Recent Low Spend
+CUST-00478,6,19,3409.45,0,High Value Loyal
+CUST-00479,106,7,464.85,2,Churn Risk
+CUST-00480,17,7,620.61,1,Recent Low Spend
+CUST-00481,19,1,78.04,1,Recent Low Spend
+CUST-00482,16,7,521.42,1,Recent Low Spend
+CUST-00483,3,9,1612.73,3,Growth Potential
+CUST-00484,56,1,56.84,1,Recent Low Spend
+CUST-00485,9,2,71.26,1,Recent Low Spend
+CUST-00486,22,4,378.31,1,Recent Low Spend
+CUST-00487,44,4,449.33,1,Recent Low Spend
+CUST-00488,3,18,3283.55,0,High Value Loyal
+CUST-00489,117,6,383.94,2,Churn Risk
+CUST-00490,104,6,402.55,2,Churn Risk
+CUST-00491,42,1,32.32,1,Recent Low Spend
+CUST-00492,33,9,771.81,3,Growth Potential
+CUST-00493,17,8,829.41,3,Growth Potential
+CUST-00494,23,11,1987.43,3,Growth Potential
+CUST-00495,58,7,675.45,1,Recent Low Spend
+CUST-00496,19,9,1024.68,3,Growth Potential
+CUST-00497,6,18,3493.56,0,High Value Loyal
+CUST-00498,76,5,449.16,1,Recent Low Spend
+CUST-00499,50,9,832.13,3,Growth Potential
+CUST-00500,26,10,938.99,3,Growth Potential
+CUST-00501,38,4,412.49,1,Recent Low Spend
+CUST-00502,28,5,495.0,1,Recent Low Spend
+CUST-00503,95,7,409.02,2,Churn Risk
+CUST-00504,35,12,1074.64,3,Growth Potential
+CUST-00505,17,6,536.22,1,Recent Low Spend
+CUST-00506,18,9,751.27,3,Growth Potential
+CUST-00507,20,11,1121.27,3,Growth Potential
+CUST-00508,6,13,2406.58,0,High Value Loyal
+CUST-00509,21,9,718.66,3,Growth Potential
+CUST-00510,65,6,656.59,1,Recent Low Spend
+CUST-00511,24,12,1189.92,3,Growth Potential
+CUST-00512,17,10,1087.55,3,Growth Potential
+CUST-00513,2,9,1736.97,3,Growth Potential
+CUST-00514,22,5,424.55,1,Recent Low Spend
+CUST-00515,17,7,775.2,3,Growth Potential
+CUST-00516,8,16,2832.73,0,High Value Loyal
+CUST-00517,139,6,413.88,2,Churn Risk
+CUST-00518,17,11,977.95,3,Growth Potential
+CUST-00519,46,4,385.26,1,Recent Low Spend
+CUST-00520,103,6,455.16,2,Churn Risk
+CUST-00521,94,6,469.72,2,Churn Risk
+CUST-00522,7,10,1785.67,3,Growth Potential
+CUST-00523,12,2,79.93,1,Recent Low Spend
+CUST-00524,18,10,834.32,3,Growth Potential
+CUST-00525,2,10,1854.37,3,Growth Potential
+CUST-00526,40,6,453.87,1,Recent Low Spend
+CUST-00527,17,3,148.93,1,Recent Low Spend
+CUST-00528,166,7,401.94,2,Churn Risk
+CUST-00529,14,3,125.34,1,Recent Low Spend
+CUST-00530,26,3,152.33,1,Recent Low Spend
+CUST-00531,136,7,513.77,2,Churn Risk
+CUST-00532,33,10,994.9,3,Growth Potential
+CUST-00533,26,5,469.36,1,Recent Low Spend
+CUST-00534,16,5,442.0,1,Recent Low Spend
+CUST-00535,59,8,666.7,3,Growth Potential
+CUST-00536,92,2,109.03,2,Churn Risk
+CUST-00537,104,3,205.03,2,Churn Risk
+CUST-00538,302,4,190.55,2,Churn Risk
+CUST-00539,21,9,990.48,3,Growth Potential
+CUST-00540,34,7,813.77,3,Growth Potential
+CUST-00541,30,11,1111.18,3,Growth Potential
+CUST-00542,6,16,3029.6,0,High Value Loyal
+CUST-00543,56,7,609.05,1,Recent Low Spend
+CUST-00544,165,4,270.49,2,Churn Risk
+CUST-00545,108,7,537.62,2,Churn Risk
+CUST-00546,117,3,201.93,2,Churn Risk
+CUST-00547,102,3,174.06,2,Churn Risk
+CUST-00548,5,19,3511.66,0,High Value Loyal
+CUST-00549,9,8,1548.74,3,Growth Potential
+CUST-00550,96,7,411.15,2,Churn Risk
+CUST-00551,39,5,507.97,1,Recent Low Spend
+CUST-00552,18,12,966.12,3,Growth Potential
+CUST-00553,21,9,1037.9,3,Growth Potential
+CUST-00554,10,16,3100.38,0,High Value Loyal
+CUST-00555,34,5,409.75,1,Recent Low Spend
+CUST-00556,174,3,211.77,2,Churn Risk
+CUST-00557,6,17,3195.16,0,High Value Loyal
+CUST-00558,22,5,427.22,1,Recent Low Spend
+CUST-00559,17,6,539.32,1,Recent Low Spend
+CUST-00560,39,7,640.42,1,Recent Low Spend
+CUST-00561,135,3,197.05,2,Churn Risk
+CUST-00562,120,2,148.52,2,Churn Risk
+CUST-00563,29,1,49.99,1,Recent Low Spend
+CUST-00564,154,7,421.23,2,Churn Risk
+CUST-00565,112,6,423.85,2,Churn Risk
+CUST-00566,47,5,465.81,1,Recent Low Spend
+CUST-00567,2,18,3294.7,0,High Value Loyal
+CUST-00568,29,8,749.42,3,Growth Potential
+CUST-00569,44,1,49.32,1,Recent Low Spend
+CUST-00570,151,4,245.9,2,Churn Risk
+CUST-00571,101,6,432.02,2,Churn Risk
+CUST-00572,2,3,135.13,1,Recent Low Spend
+CUST-00573,169,3,271.47,2,Churn Risk
+CUST-00574,29,10,1075.2,3,Growth Potential
+CUST-00575,22,5,406.08,1,Recent Low Spend
+CUST-00576,4,14,2566.38,0,High Value Loyal
+CUST-00577,7,13,2498.26,0,High Value Loyal
+CUST-00578,21,6,587.71,1,Recent Low Spend
+CUST-00579,24,5,519.37,1,Recent Low Spend
+CUST-00580,114,3,172.72,2,Churn Risk
+CUST-00581,129,6,388.03,2,Churn Risk
+CUST-00582,203,6,434.75,2,Churn Risk
+CUST-00583,22,8,754.2,3,Growth Potential
+CUST-00584,96,5,433.07,2,Churn Risk
+CUST-00585,64,5,463.9,1,Recent Low Spend
+CUST-00586,27,10,851.02,3,Growth Potential
+CUST-00587,126,7,502.59,2,Churn Risk
+CUST-00588,17,10,902.86,3,Growth Potential
+CUST-00589,5,10,1896.82,3,Growth Potential
+CUST-00590,34,7,653.34,1,Recent Low Spend
+CUST-00591,6,2,85.0,1,Recent Low Spend
+CUST-00592,59,1,41.0,1,Recent Low Spend
+CUST-00593,11,10,1837.25,3,Growth Potential
+CUST-00594,166,3,195.63,2,Churn Risk
+CUST-00595,7,17,2791.35,0,High Value Loyal
+CUST-00596,18,4,446.46,1,Recent Low Spend
+CUST-00597,34,6,561.19,1,Recent Low Spend
+CUST-00598,118,7,446.95,2,Churn Risk
+CUST-00599,97,7,450.71,2,Churn Risk
+CUST-00600,7,14,2451.03,0,High Value Loyal
+CUST-00601,3,20,3981.08,0,High Value Loyal
+CUST-00602,28,6,516.11,1,Recent Low Spend
+CUST-00603,173,2,161.11,2,Churn Risk
+CUST-00604,201,2,113.03,2,Churn Risk
+CUST-00605,347,3,207.8,2,Churn Risk
+CUST-00606,21,10,1051.94,3,Growth Potential
+CUST-00607,24,11,1154.23,3,Growth Potential
+CUST-00608,7,12,2163.52,0,High Value Loyal
+CUST-00609,25,6,508.31,1,Recent Low Spend
+CUST-00610,6,9,1540.94,3,Growth Potential
+CUST-00611,18,10,1007.12,3,Growth Potential
+CUST-00612,22,8,658.47,3,Growth Potential
+CUST-00613,41,4,435.1,1,Recent Low Spend
+CUST-00614,49,3,125.68,1,Recent Low Spend
+CUST-00615,149,3,171.33,2,Churn Risk
+CUST-00616,42,1,64.15,1,Recent Low Spend
+CUST-00617,20,5,399.72,1,Recent Low Spend
+CUST-00618,277,2,185.0,2,Churn Risk
+CUST-00619,68,5,435.78,1,Recent Low Spend
+CUST-00620,181,2,124.19,2,Churn Risk
+CUST-00621,28,12,1143.16,3,Growth Potential
+CUST-00622,9,12,2122.43,3,Growth Potential
+CUST-00623,16,7,689.81,1,Recent Low Spend
+CUST-00624,41,1,44.6,1,Recent Low Spend
+CUST-00625,32,4,365.2,1,Recent Low Spend
+CUST-00626,28,6,469.59,1,Recent Low Spend
+CUST-00627,17,9,705.99,3,Growth Potential
+CUST-00628,3,18,3311.02,0,High Value Loyal
+CUST-00629,13,1,52.35,1,Recent Low Spend
+CUST-00630,20,6,587.6,1,Recent Low Spend
+CUST-00631,106,2,101.04,2,Churn Risk
+CUST-00632,149,3,234.31,2,Churn Risk
+CUST-00633,7,12,2238.32,0,High Value Loyal
+CUST-00634,29,11,1091.85,3,Growth Potential
+CUST-00635,106,6,398.58,2,Churn Risk
+CUST-00636,17,4,354.95,1,Recent Low Spend
+CUST-00637,29,10,866.69,3,Growth Potential
+CUST-00638,31,4,332.1,1,Recent Low Spend
+CUST-00639,2,8,1492.67,3,Growth Potential
+CUST-00640,22,9,896.72,3,Growth Potential
+CUST-00641,2,13,2603.78,0,High Value Loyal
+CUST-00642,153,5,298.3,2,Churn Risk
+CUST-00643,26,8,795.76,3,Growth Potential
+CUST-00644,42,9,888.61,3,Growth Potential
+CUST-00645,24,7,563.57,1,Recent Low Spend
+CUST-00646,19,8,749.31,3,Growth Potential
+CUST-00647,5,18,3319.26,0,High Value Loyal
+CUST-00648,16,8,669.12,3,Growth Potential
+CUST-00649,23,3,182.95,1,Recent Low Spend
+CUST-00650,95,3,163.54,2,Churn Risk
+CUST-00651,166,6,362.4,2,Churn Risk
+CUST-00652,17,11,970.58,3,Growth Potential
+CUST-00653,3,2,110.41,1,Recent Low Spend
+CUST-00654,15,2,127.24,1,Recent Low Spend
+CUST-00655,51,5,582.67,1,Recent Low Spend
+CUST-00656,21,8,842.81,3,Growth Potential
+CUST-00657,2,18,3444.69,0,High Value Loyal
+CUST-00658,47,4,326.57,1,Recent Low Spend
+CUST-00659,179,4,280.68,2,Churn Risk
+CUST-00660,26,7,654.22,1,Recent Low Spend
+CUST-00661,19,9,863.69,3,Growth Potential
+CUST-00662,155,2,98.66,2,Churn Risk
+CUST-00663,118,6,407.49,2,Churn Risk
+CUST-00664,118,7,525.69,2,Churn Risk
+CUST-00665,2,15,2713.68,0,High Value Loyal
+CUST-00666,8,19,3348.9,0,High Value Loyal
+CUST-00667,6,10,1725.89,3,Growth Potential
+CUST-00668,26,3,120.69,1,Recent Low Spend
+CUST-00669,157,4,241.94,2,Churn Risk
+CUST-00670,144,5,318.49,2,Churn Risk
+CUST-00671,20,5,471.99,1,Recent Low Spend
+CUST-00672,33,11,992.58,3,Growth Potential
+CUST-00673,275,2,77.0,2,Churn Risk
+CUST-00674,33,12,1006.51,3,Growth Potential
+CUST-00675,125,4,277.91,2,Churn Risk
+CUST-00676,23,12,1202.2,3,Growth Potential
+CUST-00677,25,4,321.87,1,Recent Low Spend
+CUST-00678,3,19,3395.14,0,High Value Loyal
+CUST-00679,98,6,455.18,2,Churn Risk
+CUST-00680,25,10,890.16,3,Growth Potential
+CUST-00681,118,4,244.38,2,Churn Risk
+CUST-00682,42,6,610.31,1,Recent Low Spend
+CUST-00683,101,2,159.65,2,Churn Risk
+CUST-00684,18,8,816.45,3,Growth Potential
+CUST-00685,19,9,801.56,3,Growth Potential
+CUST-00686,10,14,2550.0,0,High Value Loyal
+CUST-00687,2,12,2379.88,0,High Value Loyal
+CUST-00688,22,11,1183.67,3,Growth Potential
+CUST-00689,29,4,353.82,1,Recent Low Spend
+CUST-00690,19,9,870.72,3,Growth Potential
+CUST-00691,3,8,1345.44,3,Growth Potential
+CUST-00692,130,5,290.83,2,Churn Risk
+CUST-00693,40,9,865.59,3,Growth Potential
+CUST-00694,6,16,2774.01,0,High Value Loyal
+CUST-00695,19,11,1005.66,3,Growth Potential
+CUST-00696,6,1,35.97,1,Recent Low Spend
+CUST-00697,300,4,294.48,2,Churn Risk
+CUST-00698,94,6,364.9,2,Churn Risk
+CUST-00699,82,4,338.36,1,Recent Low Spend
+CUST-00700,112,3,159.03,2,Churn Risk
+CUST-00701,44,5,497.39,1,Recent Low Spend
+CUST-00702,140,3,242.18,2,Churn Risk
+CUST-00703,14,3,155.79,1,Recent Low Spend
+CUST-00704,9,11,2078.63,3,Growth Potential
+CUST-00705,20,11,913.46,3,Growth Potential
+CUST-00706,35,7,792.07,3,Growth Potential
+CUST-00707,20,11,988.89,3,Growth Potential
+CUST-00708,28,9,912.64,3,Growth Potential
+CUST-00709,105,5,281.84,2,Churn Risk
+CUST-00710,253,4,282.65,2,Churn Risk
+CUST-00711,44,4,403.04,1,Recent Low Spend
+CUST-00712,10,3,127.88,1,Recent Low Spend
+CUST-00713,5,19,3282.84,0,High Value Loyal
+CUST-00714,25,8,790.47,3,Growth Potential
+CUST-00715,18,8,806.9,3,Growth Potential
+CUST-00716,18,8,815.6,3,Growth Potential
+CUST-00717,34,5,469.37,1,Recent Low Spend
+CUST-00718,4,14,2410.78,0,High Value Loyal
+CUST-00719,130,2,95.03,2,Churn Risk
+CUST-00720,2,19,3544.27,0,High Value Loyal
+CUST-00721,175,3,221.36,2,Churn Risk
+CUST-00722,14,2,95.29,1,Recent Low Spend
+CUST-00723,23,5,534.2,1,Recent Low Spend
+CUST-00724,18,11,1856.21,3,Growth Potential
+CUST-00725,92,6,429.56,2,Churn Risk
+CUST-00726,33,4,397.68,1,Recent Low Spend
+CUST-00727,55,10,1027.4,3,Growth Potential
+CUST-00728,38,5,487.63,1,Recent Low Spend
+CUST-00729,188,3,260.82,2,Churn Risk
+CUST-00730,28,4,395.43,1,Recent Low Spend
+CUST-00731,21,8,663.09,3,Growth Potential
+CUST-00732,19,12,1183.03,3,Growth Potential
+CUST-00733,98,4,269.16,2,Churn Risk
+CUST-00734,2,20,3590.18,0,High Value Loyal
+CUST-00735,49,1,61.95,1,Recent Low Spend
+CUST-00736,118,3,190.6,2,Churn Risk
+CUST-00737,38,7,638.26,1,Recent Low Spend
+CUST-00738,20,6,617.14,1,Recent Low Spend
+CUST-00739,137,6,441.82,2,Churn Risk
+CUST-00740,20,9,967.34,3,Growth Potential
+CUST-00741,215,5,375.33,2,Churn Risk
+CUST-00742,29,7,796.88,3,Growth Potential
+CUST-00743,2,17,2988.14,0,High Value Loyal
+CUST-00744,140,5,292.9,2,Churn Risk
+CUST-00745,19,10,976.91,3,Growth Potential
+CUST-00746,7,12,2374.24,0,High Value Loyal
+CUST-00747,173,2,170.12,2,Churn Risk
+CUST-00748,296,2,141.29,2,Churn Risk
+CUST-00749,73,5,490.33,1,Recent Low Spend
+CUST-00750,26,6,676.91,1,Recent Low Spend
+CUST-00751,111,5,354.79,2,Churn Risk
+CUST-00752,19,8,769.37,3,Growth Potential
+CUST-00753,4,16,3078.71,0,High Value Loyal
+CUST-00754,150,5,302.83,2,Churn Risk
+CUST-00755,39,7,587.9,1,Recent Low Spend
+CUST-00756,50,6,624.92,1,Recent Low Spend
+CUST-00757,97,5,331.14,2,Churn Risk
+CUST-00758,178,5,249.21,2,Churn Risk
+CUST-00759,3,19,3366.04,0,High Value Loyal
+CUST-00760,51,7,745.37,1,Recent Low Spend
+CUST-00761,16,11,946.98,3,Growth Potential
+CUST-00762,18,5,465.97,1,Recent Low Spend
+CUST-00763,173,7,565.4,2,Churn Risk
+CUST-00764,38,11,1254.72,3,Growth Potential
+CUST-00765,224,2,99.67,2,Churn Risk
+CUST-00766,103,6,309.33,2,Churn Risk
+CUST-00767,29,11,1107.51,3,Growth Potential
+CUST-00768,216,5,359.45,2,Churn Risk
+CUST-00769,44,4,350.49,1,Recent Low Spend
+CUST-00770,32,11,1030.49,3,Growth Potential
+CUST-00771,35,6,557.39,1,Recent Low Spend
+CUST-00772,17,10,831.57,3,Growth Potential
+CUST-00773,107,3,189.53,2,Churn Risk
+CUST-00774,23,12,1090.71,3,Growth Potential
+CUST-00775,5,10,2064.56,3,Growth Potential
+CUST-00776,17,8,675.01,3,Growth Potential
+CUST-00777,47,9,904.46,3,Growth Potential
+CUST-00778,124,6,327.19,2,Churn Risk
+CUST-00779,8,9,1613.5,3,Growth Potential
+CUST-00780,45,12,1159.38,3,Growth Potential
+CUST-00781,18,6,696.38,1,Recent Low Spend
+CUST-00782,25,12,1266.86,3,Growth Potential
+CUST-00783,23,4,484.17,1,Recent Low Spend
+CUST-00784,6,19,3392.26,0,High Value Loyal
+CUST-00785,31,4,328.31,1,Recent Low Spend
+CUST-00786,3,16,2878.6,0,High Value Loyal
+CUST-00787,3,13,2382.27,0,High Value Loyal
+CUST-00788,166,6,432.38,2,Churn Risk
+CUST-00789,3,13,2635.82,0,High Value Loyal
+CUST-00790,27,5,529.68,1,Recent Low Spend
+CUST-00791,14,2,100.14,1,Recent Low Spend
+CUST-00792,16,8,758.8,3,Growth Potential
+CUST-00793,43,1,36.71,1,Recent Low Spend
+CUST-00794,18,10,913.66,3,Growth Potential
+CUST-00795,35,6,549.36,1,Recent Low Spend
+CUST-00796,19,10,943.11,3,Growth Potential
+CUST-00797,124,2,162.04,2,Churn Risk
+CUST-00798,10,3,105.98,1,Recent Low Spend
+CUST-00799,22,1,57.52,1,Recent Low Spend
+CUST-00800,140,4,287.38,2,Churn Risk
+CUST-00801,139,7,445.87,2,Churn Risk
+CUST-00802,258,3,139.4,2,Churn Risk
+CUST-00803,49,1,54.83,1,Recent Low Spend
+CUST-00804,2,11,2076.42,3,Growth Potential
+CUST-00805,186,7,480.93,2,Churn Risk
+CUST-00806,7,16,2857.14,0,High Value Loyal
+CUST-00807,142,6,411.54,2,Churn Risk
+CUST-00808,33,10,918.88,3,Growth Potential
+CUST-00809,172,3,199.09,2,Churn Risk
+CUST-00810,206,2,158.52,2,Churn Risk
+CUST-00811,163,6,373.88,2,Churn Risk
+CUST-00812,127,4,213.84,2,Churn Risk
+CUST-00813,26,1,49.84,1,Recent Low Spend
+CUST-00814,37,10,973.81,3,Growth Potential
+CUST-00815,48,8,678.85,3,Growth Potential
+CUST-00816,29,8,731.55,3,Growth Potential
+CUST-00817,46,5,353.13,1,Recent Low Spend
+CUST-00818,3,18,3322.1,0,High Value Loyal
+CUST-00819,27,10,929.73,3,Growth Potential
+CUST-00820,226,3,194.59,2,Churn Risk
+CUST-00821,9,8,1537.04,3,Growth Potential
+CUST-00822,165,4,247.98,2,Churn Risk
+CUST-00823,133,4,319.13,2,Churn Risk
+CUST-00824,2,11,1926.9,3,Growth Potential
+CUST-00825,49,10,1007.32,3,Growth Potential
+CUST-00826,76,5,435.97,1,Recent Low Spend
+CUST-00827,22,7,572.19,1,Recent Low Spend
+CUST-00828,3,13,2093.85,0,High Value Loyal
+CUST-00829,22,4,406.7,1,Recent Low Spend
+CUST-00830,40,6,673.5,1,Recent Low Spend
+CUST-00831,8,14,2661.28,0,High Value Loyal
+CUST-00832,16,9,835.6,3,Growth Potential
+CUST-00833,28,9,805.8,3,Growth Potential
+CUST-00834,8,2,77.6,1,Recent Low Spend
+CUST-00835,11,9,1726.92,3,Growth Potential
+CUST-00836,21,10,743.91,3,Growth Potential
+CUST-00837,3,20,3588.19,0,High Value Loyal
+CUST-00838,21,6,684.01,1,Recent Low Spend
+CUST-00839,21,4,418.78,1,Recent Low Spend
+CUST-00840,13,2,85.09,1,Recent Low Spend
+CUST-00841,163,2,91.09,2,Churn Risk
+CUST-00842,42,10,853.41,3,Growth Potential
+CUST-00843,127,5,422.97,2,Churn Risk
+CUST-00844,27,3,159.58,1,Recent Low Spend
+CUST-00845,146,4,266.08,2,Churn Risk
+CUST-00846,8,2,94.71,1,Recent Low Spend
+CUST-00847,24,5,437.79,1,Recent Low Spend
+CUST-00848,17,7,682.93,1,Recent Low Spend
+CUST-00849,24,10,932.49,3,Growth Potential
+CUST-00850,99,5,327.03,2,Churn Risk
+CUST-00851,101,6,412.91,2,Churn Risk
+CUST-00852,169,6,441.55,2,Churn Risk
+CUST-00853,25,1,72.92,1,Recent Low Spend
+CUST-00854,112,5,327.68,2,Churn Risk
+CUST-00855,28,2,67.78,1,Recent Low Spend
+CUST-00856,23,2,87.67,1,Recent Low Spend
+CUST-00857,188,3,148.45,2,Churn Risk
+CUST-00858,200,6,372.55,2,Churn Risk
+CUST-00859,117,5,249.83,2,Churn Risk
+CUST-00860,35,6,509.83,1,Recent Low Spend
+CUST-00861,109,5,341.61,2,Churn Risk
+CUST-00862,168,4,239.66,2,Churn Risk
+CUST-00863,23,2,77.64,1,Recent Low Spend
+CUST-00864,9,16,2996.53,0,High Value Loyal
+CUST-00865,60,4,387.95,1,Recent Low Spend
+CUST-00866,7,12,2284.15,0,High Value Loyal
+CUST-00867,4,18,3174.17,0,High Value Loyal
+CUST-00868,26,5,522.05,1,Recent Low Spend
+CUST-00869,24,6,582.59,1,Recent Low Spend
+CUST-00870,58,6,542.78,1,Recent Low Spend
+CUST-00871,2,19,3576.76,0,High Value Loyal
+CUST-00872,43,8,705.22,3,Growth Potential
+CUST-00873,2,13,2288.38,0,High Value Loyal
+CUST-00874,3,13,2401.79,0,High Value Loyal
+CUST-00875,3,15,2749.7,0,High Value Loyal
+CUST-00876,55,6,471.01,1,Recent Low Spend
+CUST-00877,3,17,3047.13,0,High Value Loyal
+CUST-00878,132,6,437.36,2,Churn Risk
+CUST-00879,92,5,312.55,2,Churn Risk
+CUST-00880,23,12,1245.83,3,Growth Potential
+CUST-00881,34,9,931.89,3,Growth Potential
+CUST-00882,22,4,359.11,1,Recent Low Spend
+CUST-00883,4,14,2599.09,0,High Value Loyal
+CUST-00884,23,12,1053.66,3,Growth Potential
+CUST-00885,161,3,208.37,2,Churn Risk
+CUST-00886,103,5,299.39,2,Churn Risk
+CUST-00887,168,6,289.13,2,Churn Risk
+CUST-00888,9,11,1986.79,3,Growth Potential
+CUST-00889,118,7,523.6,2,Churn Risk
+CUST-00890,22,2,81.59,1,Recent Low Spend
+CUST-00891,130,5,316.1,2,Churn Risk
+CUST-00892,22,10,902.72,3,Growth Potential
+CUST-00893,9,1,52.44,1,Recent Low Spend
+CUST-00894,3,3,138.99,1,Recent Low Spend
+CUST-00895,102,5,360.51,2,Churn Risk
+CUST-00896,2,15,2513.33,0,High Value Loyal
+CUST-00897,34,11,1081.87,3,Growth Potential
+CUST-00898,27,10,907.94,3,Growth Potential
+CUST-00899,132,6,408.87,2,Churn Risk
+CUST-00900,16,3,114.32,1,Recent Low Spend
+CUST-00901,44,10,932.06,3,Growth Potential
+CUST-00902,6,10,1846.02,3,Growth Potential
+CUST-00903,2,3,121.44,1,Recent Low Spend
+CUST-00904,21,8,644.9,3,Growth Potential
+CUST-00905,104,5,383.51,2,Churn Risk
+CUST-00906,108,7,434.9,2,Churn Risk
+CUST-00907,105,6,352.87,2,Churn Risk
+CUST-00908,21,12,1279.29,3,Growth Potential
+CUST-00909,142,5,369.41,2,Churn Risk
+CUST-00910,279,2,130.97,2,Churn Risk
+CUST-00911,24,8,790.71,3,Growth Potential
+CUST-00912,6,10,1853.83,3,Growth Potential
+CUST-00913,30,4,400.63,1,Recent Low Spend
+CUST-00914,15,2,90.67,1,Recent Low Spend
+CUST-00915,38,5,464.33,1,Recent Low Spend
+CUST-00916,25,5,513.26,1,Recent Low Spend
+CUST-00917,3,14,2503.63,0,High Value Loyal
+CUST-00918,233,2,79.25,2,Churn Risk
+CUST-00919,246,4,236.41,2,Churn Risk
+CUST-00920,137,6,434.01,2,Churn Risk
+CUST-00921,40,7,594.71,1,Recent Low Spend
+CUST-00922,9,17,3122.61,0,High Value Loyal
+CUST-00923,14,11,1984.39,3,Growth Potential
+CUST-00924,8,9,1737.62,3,Growth Potential
+CUST-00925,18,8,810.82,3,Growth Potential
+CUST-00926,28,8,814.66,3,Growth Potential
+CUST-00927,26,10,904.87,3,Growth Potential
+CUST-00928,25,11,1103.19,3,Growth Potential
+CUST-00929,124,2,106.33,2,Churn Risk
+CUST-00930,18,9,912.68,3,Growth Potential
+CUST-00931,5,8,1516.71,3,Growth Potential
+CUST-00932,28,1,37.47,1,Recent Low Spend
+CUST-00933,22,12,1129.39,3,Growth Potential
+CUST-00934,17,9,851.81,3,Growth Potential
+CUST-00935,216,4,282.14,2,Churn Risk
+CUST-00936,160,2,180.82,2,Churn Risk
+CUST-00937,272,7,388.07,2,Churn Risk
+CUST-00938,19,9,869.1,3,Growth Potential
+CUST-00939,18,7,606.26,1,Recent Low Spend
+CUST-00940,8,3,156.2,1,Recent Low Spend
+CUST-00941,241,2,118.42,2,Churn Risk
+CUST-00942,2,15,2731.27,0,High Value Loyal
+CUST-00943,6,20,3780.68,0,High Value Loyal
+CUST-00944,59,5,370.62,1,Recent Low Spend
+CUST-00945,23,3,130.92,1,Recent Low Spend
+CUST-00946,102,7,505.57,2,Churn Risk
+CUST-00947,44,6,501.44,1,Recent Low Spend
+CUST-00948,24,8,873.95,3,Growth Potential
+CUST-00949,15,11,2029.52,3,Growth Potential
+CUST-00950,92,7,395.54,2,Churn Risk
+CUST-00951,20,5,500.92,1,Recent Low Spend
+CUST-00952,127,5,352.88,2,Churn Risk
+CUST-00953,205,2,156.76,2,Churn Risk
+CUST-00954,174,7,355.11,2,Churn Risk
+CUST-00955,167,3,226.22,2,Churn Risk
+CUST-00956,6,15,2811.76,0,High Value Loyal
+CUST-00957,33,10,976.33,3,Growth Potential
+CUST-00958,33,4,380.16,1,Recent Low Spend
+CUST-00959,2,8,1347.58,3,Growth Potential
+CUST-00960,21,12,1024.42,3,Growth Potential
+CUST-00961,44,7,612.75,1,Recent Low Spend
+CUST-00962,92,3,218.99,2,Churn Risk
+CUST-00963,99,6,400.82,2,Churn Risk
+CUST-00964,13,3,123.12,1,Recent Low Spend
+CUST-00965,18,11,1121.43,3,Growth Potential
+CUST-00966,56,1,72.44,1,Recent Low Spend
+CUST-00967,7,20,3668.35,0,High Value Loyal
+CUST-00968,6,16,3050.42,0,High Value Loyal
+CUST-00969,33,5,533.2,1,Recent Low Spend
+CUST-00970,4,18,3248.0,0,High Value Loyal
+CUST-00971,39,5,510.66,1,Recent Low Spend
+CUST-00972,4,19,3341.46,0,High Value Loyal
+CUST-00973,2,11,1928.8,3,Growth Potential
+CUST-00974,17,2,80.31,1,Recent Low Spend
+CUST-00975,91,4,176.71,2,Churn Risk
+CUST-00976,111,6,328.08,2,Churn Risk
+CUST-00977,17,7,692.66,1,Recent Low Spend
+CUST-00978,34,12,991.75,3,Growth Potential
+CUST-00979,34,5,430.25,1,Recent Low Spend
+CUST-00980,33,11,1026.88,3,Growth Potential
+CUST-00981,101,4,385.82,2,Churn Risk
+CUST-00982,83,7,685.19,1,Recent Low Spend
+CUST-00983,29,4,272.08,1,Recent Low Spend
+CUST-00984,61,7,773.85,1,Recent Low Spend
+CUST-00985,18,7,581.21,1,Recent Low Spend
+CUST-00986,2,18,3164.51,0,High Value Loyal
+CUST-00987,136,4,254.49,2,Churn Risk
+CUST-00988,18,11,1247.99,3,Growth Potential
+CUST-00989,31,4,339.1,1,Recent Low Spend
+CUST-00990,16,5,438.55,1,Recent Low Spend
+CUST-00991,29,6,535.84,1,Recent Low Spend
+CUST-00992,36,9,784.59,3,Growth Potential
+CUST-00993,5,12,2163.39,0,High Value Loyal
+CUST-00994,25,12,1088.9,3,Growth Potential
+CUST-00995,37,5,378.89,1,Recent Low Spend
+CUST-00996,106,2,115.53,2,Churn Risk
+CUST-00997,132,6,401.94,2,Churn Risk
+CUST-00998,149,4,185.31,2,Churn Risk
+CUST-00999,130,6,399.63,2,Churn Risk
+CUST-01000,16,11,1066.74,3,Growth Potential
+CUST-01001,37,4,410.15,1,Recent Low Spend
+CUST-01002,42,4,314.85,1,Recent Low Spend
+CUST-01003,42,3,147.04,1,Recent Low Spend
+CUST-01004,2,9,1460.9,3,Growth Potential
+CUST-01005,123,3,233.55,2,Churn Risk
+CUST-01006,37,8,824.29,3,Growth Potential
+CUST-01007,26,5,477.0,1,Recent Low Spend
+CUST-01008,21,9,809.2,3,Growth Potential
+CUST-01009,102,4,218.35,2,Churn Risk
+CUST-01010,33,6,577.72,1,Recent Low Spend
+CUST-01011,195,3,218.2,2,Churn Risk
+CUST-01012,7,16,2982.95,0,High Value Loyal
+CUST-01013,28,9,993.44,3,Growth Potential
+CUST-01014,47,4,355.07,1,Recent Low Spend
+CUST-01015,48,1,54.76,1,Recent Low Spend
+CUST-01016,58,1,38.97,1,Recent Low Spend
+CUST-01017,23,9,861.95,3,Growth Potential
+CUST-01018,6,14,2380.96,0,High Value Loyal
+CUST-01019,21,10,1026.64,3,Growth Potential
+CUST-01020,169,2,119.78,2,Churn Risk
+CUST-01021,8,1,64.61,1,Recent Low Spend
+CUST-01022,22,9,871.07,3,Growth Potential
+CUST-01023,30,4,401.36,1,Recent Low Spend
+CUST-01024,21,11,1091.15,3,Growth Potential
+CUST-01025,48,4,346.75,1,Recent Low Spend
+CUST-01026,41,2,70.51,1,Recent Low Spend
+CUST-01027,136,4,275.51,2,Churn Risk
+CUST-01028,18,6,440.84,1,Recent Low Spend
+CUST-01029,5,10,1709.39,3,Growth Potential
+CUST-01030,44,7,652.18,1,Recent Low Spend
+CUST-01031,2,12,2113.69,3,Growth Potential
+CUST-01032,2,11,1788.72,3,Growth Potential
+CUST-01033,2,8,1435.46,3,Growth Potential
+CUST-01034,3,11,2262.76,3,Growth Potential
+CUST-01035,18,10,977.66,3,Growth Potential
+CUST-01036,3,10,1841.18,3,Growth Potential
+CUST-01037,32,5,563.01,1,Recent Low Spend
+CUST-01038,16,6,559.4,1,Recent Low Spend
+CUST-01039,25,12,1177.82,3,Growth Potential
+CUST-01040,29,7,679.11,1,Recent Low Spend
+CUST-01041,7,10,1711.94,3,Growth Potential
+CUST-01042,149,6,395.98,2,Churn Risk
+CUST-01043,23,10,953.1,3,Growth Potential
+CUST-01044,17,9,820.0,3,Growth Potential
+CUST-01045,22,1,37.63,1,Recent Low Spend
+CUST-01046,21,11,942.71,3,Growth Potential
+CUST-01047,157,5,286.66,2,Churn Risk
+CUST-01048,52,5,395.13,1,Recent Low Spend
+CUST-01049,59,1,40.65,1,Recent Low Spend
+CUST-01050,19,11,824.78,3,Growth Potential
+CUST-01051,32,6,508.96,1,Recent Low Spend
+CUST-01052,3,18,3264.79,0,High Value Loyal
+CUST-01053,29,8,749.92,3,Growth Potential
+CUST-01054,12,13,2245.53,0,High Value Loyal
+CUST-01055,16,9,894.82,3,Growth Potential
+CUST-01056,4,16,2785.72,0,High Value Loyal
+CUST-01057,4,18,3147.67,0,High Value Loyal
+CUST-01058,33,11,1099.39,3,Growth Potential
+CUST-01059,16,12,1311.21,3,Growth Potential
+CUST-01060,93,4,296.83,2,Churn Risk
+CUST-01061,28,6,402.33,1,Recent Low Spend
+CUST-01062,307,3,147.13,2,Churn Risk
+CUST-01063,6,16,3169.69,0,High Value Loyal
+CUST-01064,38,5,525.16,1,Recent Low Spend
+CUST-01065,20,8,599.48,3,Growth Potential
+CUST-01066,24,12,1187.67,3,Growth Potential
+CUST-01067,25,10,1082.57,3,Growth Potential
+CUST-01068,31,8,787.82,3,Growth Potential
+CUST-01069,16,11,1042.41,3,Growth Potential
+CUST-01070,19,12,1169.14,3,Growth Potential
+CUST-01071,42,11,1124.07,3,Growth Potential
+CUST-01072,24,10,959.23,3,Growth Potential
+CUST-01073,24,3,129.3,1,Recent Low Spend
+CUST-01074,93,3,114.97,2,Churn Risk
+CUST-01075,5,18,3388.12,0,High Value Loyal
+CUST-01076,20,7,675.29,1,Recent Low Spend
+CUST-01077,137,3,222.45,2,Churn Risk
+CUST-01078,17,12,1309.18,3,Growth Potential
+CUST-01079,99,6,417.81,2,Churn Risk
+CUST-01080,19,8,793.08,3,Growth Potential
+CUST-01081,23,6,603.96,1,Recent Low Spend
+CUST-01082,36,5,521.07,1,Recent Low Spend
+CUST-01083,25,8,1285.1,3,Growth Potential
+CUST-01084,145,3,259.78,2,Churn Risk
+CUST-01085,21,4,333.39,1,Recent Low Spend
+CUST-01086,2,19,3654.04,0,High Value Loyal
+CUST-01087,103,3,235.27,2,Churn Risk
+CUST-01088,19,12,1205.13,3,Growth Potential
+CUST-01089,24,6,571.6,1,Recent Low Spend
+CUST-01090,19,8,743.28,3,Growth Potential
+CUST-01091,16,12,1058.13,3,Growth Potential
+CUST-01092,33,3,127.5,1,Recent Low Spend
+CUST-01093,5,14,2339.11,0,High Value Loyal
+CUST-01094,3,19,3378.09,0,High Value Loyal
+CUST-01095,3,15,2805.64,0,High Value Loyal
+CUST-01096,26,11,958.07,3,Growth Potential
+CUST-01097,21,11,1149.14,3,Growth Potential
+CUST-01098,145,7,499.54,2,Churn Risk
+CUST-01099,19,10,985.51,3,Growth Potential
+CUST-01100,16,12,1243.45,3,Growth Potential
+CUST-01101,128,2,175.04,2,Churn Risk
+CUST-01102,36,7,767.0,1,Recent Low Spend
+CUST-01103,60,1,38.24,1,Recent Low Spend
+CUST-01104,18,12,960.76,3,Growth Potential
+CUST-01105,92,7,403.44,2,Churn Risk
+CUST-01106,185,4,183.51,2,Churn Risk
+CUST-01107,55,10,1008.46,3,Growth Potential
+CUST-01108,4,18,3100.19,0,High Value Loyal
+CUST-01109,5,2,77.4,1,Recent Low Spend
+CUST-01110,68,8,806.36,3,Growth Potential
+CUST-01111,105,4,231.66,2,Churn Risk
+CUST-01112,32,10,1005.45,3,Growth Potential
+CUST-01113,151,7,447.63,2,Churn Risk
+CUST-01114,19,6,579.36,1,Recent Low Spend
+CUST-01115,16,8,809.3,3,Growth Potential
+CUST-01116,2,9,1619.16,3,Growth Potential
+CUST-01117,22,11,1050.37,3,Growth Potential
+CUST-01118,20,9,865.78,3,Growth Potential
+CUST-01119,20,2,76.18,1,Recent Low Spend
+CUST-01120,134,5,288.17,2,Churn Risk
+CUST-01121,40,4,323.87,1,Recent Low Spend
+CUST-01122,4,16,2780.81,0,High Value Loyal
+CUST-01123,13,2,97.38,1,Recent Low Spend
+CUST-01124,118,4,231.46,2,Churn Risk
+CUST-01125,2,17,2885.07,0,High Value Loyal
+CUST-01126,20,8,744.4,3,Growth Potential
+CUST-01127,143,7,528.9,2,Churn Risk
+CUST-01128,2,17,2872.23,0,High Value Loyal
+CUST-01129,122,4,259.1,2,Churn Risk
+CUST-01130,2,15,2851.22,0,High Value Loyal
+CUST-01131,138,5,401.29,2,Churn Risk
+CUST-01132,91,3,160.49,2,Churn Risk
+CUST-01133,17,8,680.14,3,Growth Potential
+CUST-01134,17,6,493.53,1,Recent Low Spend
+CUST-01135,33,3,107.83,1,Recent Low Spend
+CUST-01136,3,15,2702.14,0,High Value Loyal
+CUST-01137,151,4,207.18,2,Churn Risk
+CUST-01138,6,12,2080.24,3,Growth Potential
+CUST-01139,48,2,92.04,1,Recent Low Spend
+CUST-01140,2,16,3013.23,0,High Value Loyal
+CUST-01141,2,16,3144.62,0,High Value Loyal
+CUST-01142,4,10,1830.2,3,Growth Potential
+CUST-01143,7,15,2589.97,0,High Value Loyal
+CUST-01144,25,8,777.32,3,Growth Potential
+CUST-01145,222,3,141.05,2,Churn Risk
+CUST-01146,23,6,574.23,1,Recent Low Spend
+CUST-01147,38,8,805.66,3,Growth Potential
+CUST-01148,22,11,1281.26,3,Growth Potential
+CUST-01149,29,4,438.98,1,Recent Low Spend
+CUST-01150,40,1,57.27,1,Recent Low Spend
+CUST-01151,11,1,40.25,1,Recent Low Spend
+CUST-01152,5,3,134.75,1,Recent Low Spend
+CUST-01153,2,19,3514.48,0,High Value Loyal
+CUST-01154,3,15,2902.65,0,High Value Loyal
+CUST-01155,6,17,3151.93,0,High Value Loyal
+CUST-01156,21,11,1037.29,3,Growth Potential
+CUST-01157,17,11,1149.48,3,Growth Potential
+CUST-01158,203,3,243.15,2,Churn Risk
+CUST-01159,2,20,3282.37,0,High Value Loyal
+CUST-01160,21,6,584.53,1,Recent Low Spend
+CUST-01161,2,12,2151.7,0,High Value Loyal
+CUST-01162,2,17,3112.57,0,High Value Loyal
+CUST-01163,35,10,968.38,3,Growth Potential
+CUST-01164,23,12,1217.64,3,Growth Potential
+CUST-01165,97,7,407.25,2,Churn Risk
+CUST-01166,112,3,181.22,2,Churn Risk
+CUST-01167,92,5,375.92,2,Churn Risk
+CUST-01168,25,9,750.12,3,Growth Potential
+CUST-01169,3,10,1854.98,3,Growth Potential
+CUST-01170,111,5,306.77,2,Churn Risk
+CUST-01171,23,9,758.89,3,Growth Potential
+CUST-01172,27,10,1061.42,3,Growth Potential
+CUST-01173,4,18,3347.51,0,High Value Loyal
+CUST-01174,130,7,552.72,2,Churn Risk
+CUST-01175,228,7,418.91,2,Churn Risk
+CUST-01176,24,12,1229.32,3,Growth Potential
+CUST-01177,245,4,319.95,2,Churn Risk
+CUST-01178,17,1,58.16,1,Recent Low Spend
+CUST-01179,31,5,548.41,1,Recent Low Spend
+CUST-01180,150,5,290.84,2,Churn Risk
+CUST-01181,100,3,192.95,2,Churn Risk
+CUST-01182,131,3,229.41,2,Churn Risk
+CUST-01183,12,16,2927.52,0,High Value Loyal
+CUST-01184,92,5,298.87,2,Churn Risk
+CUST-01185,3,15,2731.94,0,High Value Loyal
+CUST-01186,108,7,447.26,2,Churn Risk
+CUST-01187,32,11,1039.23,3,Growth Potential
+CUST-01188,7,13,2430.14,0,High Value Loyal
+CUST-01189,7,15,2668.81,0,High Value Loyal
+CUST-01190,163,3,193.47,2,Churn Risk
+CUST-01191,5,16,2809.56,0,High Value Loyal
+CUST-01192,153,3,251.61,2,Churn Risk
+CUST-01193,4,20,3642.56,0,High Value Loyal
+CUST-01194,16,11,1194.03,3,Growth Potential
+CUST-01195,109,6,363.5,2,Churn Risk
+CUST-01196,3,17,2947.41,0,High Value Loyal
+CUST-01197,21,9,820.12,3,Growth Potential
+CUST-01198,21,10,1659.82,3,Growth Potential
+CUST-01199,3,13,2320.2,0,High Value Loyal
+CUST-01200,95,6,439.85,2,Churn Risk
